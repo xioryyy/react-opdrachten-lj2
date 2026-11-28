@@ -1,13 +1,13 @@
-import './App.css'
-import Books from './components/Book'
+import "./App.css";
+import Booklist from "./components/Booklist";
 
 function App() {
-
   return (
-    <>
-      <h1>Opdracht 1 - Books</h1>
-    </>
-  )
+    <div>
+      <h1>Top 3 Bestseller Books</h1>
+      <Booklist />
+    </div>
+  );
 }
 
-export default App
+export default App;
