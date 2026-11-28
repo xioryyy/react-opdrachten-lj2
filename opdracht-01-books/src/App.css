@@ -74,5 +74,27 @@
 }
 
 h1 {
-  color: #222222;
+  color: #fff6f6;
+}
+
+header {
+  background-color: #333333;
+  padding: 20px;
+  margin-bottom: 30px;
+}
+
+.nav-links {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.nav-links span {
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+.layout {
+  width: 80vw;
+  margin: 0 auto;
 }
