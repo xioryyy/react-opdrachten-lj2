@@ -1,26 +1,20 @@
-
+import { useState } from "react";
 import Book from "./Book";
+import booksData from "./data.js";
 
 function Booklist() {
+  const [books, setBooks] = useState(booksData);
+
   return (
     <div className="book-list">
-      <Book
-        title="Harry Potter"
-        author="J.K. Rowling"
-        image="/images/book-1.png"
-      />
-
-      <Book
-        title="Fantasia VI"
-        author="Geronimo Stilton"
-        image="/images/book-2.png"
-      />
-
-      <Book
-        title="The Hunger Games"
-        author="Suzanne Collins"
-        image="/images/book-3.png"
-      />
+      {books.map((book, index) => (
+        <Book
+          key={index}
+          title={book.title}
+          author={book.author}
+          image={book.image}
+        />
+      ))}
     </div>
   );
 }
