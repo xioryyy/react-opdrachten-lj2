@@ -1,12 +1,14 @@
+
 import Clock from "./components/Clock";
 import PageTimer from "./components/PageTimer";
-import './App.css'
+import WelcomeMessage from "./components/WelcomeMessage";
 
 function App() {
   return (
     <div>
-      <PageTimer />
       <Clock />
+      <PageTimer />
+      <WelcomeMessage />
     </div>
   );
 }
