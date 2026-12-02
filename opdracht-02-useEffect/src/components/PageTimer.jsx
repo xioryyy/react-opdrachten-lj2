@@ -20,7 +20,7 @@ function PageTimer() {
 
   return (
     <div>
-      <p>Je bent al {seconds} seconden op deze pagina.</p>
+      <h2>Je bent al {seconds} seconden op deze pagina.</h2>
     </div>
   );
 }

@@ -14,11 +14,11 @@ function Clock() {
   }, []);
 
   return (
-    <div className="clock">
-     {currentTime.toLocaleTimeString("nl-NL", {
-  hour12: false
-})}
-    </div>
+    <h2 className="clock">
+      {currentTime.toLocaleTimeString("nl-NL", {
+        hour12: false
+      })}
+    </h2>
   );
 }
 
