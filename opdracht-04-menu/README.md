@@ -49,7 +49,7 @@ Maak een menu-overzicht met gerechten. De data staat klaar in `data.js`.
 ## Voorbeeld van het eindresultaat
 
 ![Voorbeeld van de overzichtspagina](./public/images/eindresultaat.png)
-
+[]
 
 ---
 
