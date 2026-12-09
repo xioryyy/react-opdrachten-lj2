@@ -6,7 +6,7 @@ function App() {
   return (
     <>
       <h1>Our Menu</h1>
-      <MenuList />
+      <MenuList/>
     </>
   )
 }

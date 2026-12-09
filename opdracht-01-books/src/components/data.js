@@ -4,15 +4,16 @@ const books = [
     author: "J.K. Rowling",
     image: "/images/book-1.png"
   },
-  {
+  {  
     title: "The Hunger Games",
     author: "Suzanne Collins",
-    image: "/images/book-2.png"
+    image: "/images/book-3.png"
+  
   },
   {
-    title: "The Hobbit",
-    author: "J.R.R. Tolkien",
-    image: "/images/book-3.png"
+      title: "Fantasy VI",
+    author: "Geronimo Stilton",
+    image: "/images/book-2.png"
   },
   {
   title: "The Hunger Games Catching fire",
