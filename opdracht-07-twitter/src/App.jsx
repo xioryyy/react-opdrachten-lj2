@@ -5,17 +5,17 @@ import MessageList from './components/MessageList'
 
 function App() {
   const [textInput, setTextInput] = useState('');
-  const [message, setMessage] = useState([]);
+  const [messages, setMessages] = useState([]);
   let name = "Senna";
   return (
 <>
 <CreateMessage
   textInput={textInput}
   setTextInput={setTextInput}
-  message={message}
-  setMessage={setMessage}
+  messages={messages}
+  setMessages={setMessages}
 />
-<MessageList name={name} message={message} />
+<MessageList name={name} messages={messages} />
 </>
 
   );

@@ -1,11 +1,11 @@
-const CreateMessage = ({textInput, setTextInput, message, setMessage}) => {
+const CreateMessage = ({textInput, setTextInput, messages, setMessages}) => {
 const userInputHandler = (e) =>{
     setTextInput(e.target.value)
 }
 
 const submitMessageHandler = (e) => {
 e.preventDefault();
-setMessage([...message, textInput])
+setMessages([...messages, textInput])
 setTextInput('');
 }
 

@@ -1,12 +1,11 @@
 import Message from './Message';
-const MessageList = ({name, message}) => {
-    return (
-<>
-{message.map((messageItem, index) => (
-<Message key={index} name={name} message={messageItem}/>
-))}
-</>
-      );
-}
- 
+
+const MessageList = ({ name, messages }) => (
+    <>
+        {messages.map((message, index) => (
+            <Message key={index} name={name} message={message} />
+        ))}
+    </>
+);
+
 export default MessageList;
