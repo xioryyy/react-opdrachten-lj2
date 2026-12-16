@@ -15,7 +15,7 @@ function Animal({ animal }) {
   }
 
   return (
-    <article
+    <section
       className="animal-card"
       role="button"
       tabIndex="0"
@@ -24,7 +24,7 @@ function Animal({ animal }) {
     >
       <img src={animal.imageUrl} alt={animal.name} />
       <h2>{animal.name}</h2>
-    </article>
+    </section>
   )
 }
 
