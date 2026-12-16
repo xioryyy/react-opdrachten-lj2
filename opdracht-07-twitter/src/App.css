@@ -5,6 +5,24 @@
   text-align: center;
 }
 
+.message-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: fit-content;
+  margin: 0 auto;
+  gap: 0.75rem;
+}
+
+.message-form h2 {
+  margin: 0;
+}
+
+.message-form textarea {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
 .logo {
   height: 6em;
   padding: 1.5em;
